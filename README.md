@@ -35,3 +35,9 @@ This project presents an independent bioinformatics reanalysis of RNA-seq data t
 - EnhancedVolcano
 - clusterProfiler
 - org.Hs.eg.db
+
+- ## References
+
+1. Gronauer R, Madersbacher L, Monfort-Lanzas P, et al. (2024). [Integrated immunogenomic analyses of high-grade serous ovarian cancer reveal vulnerability to combination immunotherapy](https://doi.org/10.3389/fimmu.2024.1489235). *Frontiers in Immunology*. DOI: 10.3389/fimmu.2024.1489235.
+
+2. [GEO Dataset: GSE237361](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237361).
